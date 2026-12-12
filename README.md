@@ -1,7 +1,7 @@
 <img src="http://rbatzing.github.io/img/bob5.png" alt="RPB Photo" align="right" width="30%"/>
 
 # _Nang Lat Seng_
-> _Praeceptor Emeritus_<br />
+
 
 # Education
 * Preschol to Grade 12 - Basic Education School No. 5
