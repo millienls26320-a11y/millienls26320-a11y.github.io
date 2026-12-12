@@ -1,4 +1,3 @@
-<img src="http://rbatzing.github.io/img/bob5.png" alt="RPB Photo" align="right" width="30%"/>
 
 # _Nang Lat Seng_
 
